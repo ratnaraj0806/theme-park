@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" width="200" height="200">
+  <!-- Peacock Feather -->
+  <defs>
+    <linearGradient id="featherGrad" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" style="stop-color:#1e90ff;stop-opacity:1" />
+      <stop offset="100%" style="stop-color:#00ced1;stop-opacity:1" />
+    </linearGradient>
+  </defs>
+  
+  <!-- Feather stem -->
+  <path d="M100 180 Q95 120 100 60" stroke="#2c5364" stroke-width="4" fill="none"/>
+  
+  <!-- Feather eye -->
+  <circle cx="100" cy="50" r="25" fill="url(#featherGrad)"/>
+  <circle cx="100" cy="50" r="15" fill="#1a1a2e"/>
+  <circle cx="100" cy="50" r="8" fill="#ffd700"/>
+  
+  <!-- Feather barbs -->
+  <path d="M100 60 Q70 80 60 100 Q70 90 100 75" fill="#38ef7d" opacity="0.7"/>
+  <path d="M100 60 Q130 80 140 100 Q130 90 100 75" fill="#11998e" opacity="0.7"/>
+  
+  <!-- Flute -->
+  <rect x="85" y="120" width="30" height="6" rx="3" fill="#ffd700"/>
+  <circle cx="92" cy="123" r="2" fill="#8b7355"/>
+  <circle cx="100" cy="123" r="2" fill="#8b7355"/>
+  <circle cx="108" cy="123" r="2" fill="#8b7355"/>
+</svg>

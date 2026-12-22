@@ -1,0 +1,460 @@
+/* Google Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700&family=Outfit:wght@300;400;600&display=swap');
+
+:root {
+    /* Krishna Theme Colors */
+    --primary-color: #6a11cb;
+    --secondary-color: #2575fc;
+    --accent-color: #ffca28;
+    /* Gold */
+    --peacock-gradient: linear-gradient(135deg, #0f2027 0%, #203a43 50%, #2c5364 100%);
+    /* Deep Blue/Green */
+    --navbar-text: #fff;
+
+    /* Light Theme Defaults */
+    --bg-color: #f8f9fa;
+    --text-color: #333;
+    --card-bg: #fff;
+    --card-shadow: rgba(0, 0, 0, 0.05);
+    --dark-overlay: rgba(0, 0, 0, 0.6);
+    --navbar-bg: linear-gradient(90deg, #11998e, #38ef7d);
+    /* Peacock Green to Royal Blue */
+
+    /* Section Backgrounds */
+    --section-bg: #ffffff;
+    --section-bg-alt: #f8f9fa;
+}
+
+[data-theme="dark"] {
+    --bg-color: #121212;
+    --text-color: #e0e0e0;
+    --card-bg: #1e1e1e;
+    --card-shadow: rgba(255, 255, 255, 0.05);
+    --dark-overlay: rgba(0, 0, 0, 0.8);
+    --primary-color: #b388ff;
+    --secondary-color: #82b1ff;
+    --navbar-bg: linear-gradient(90deg, #0f2027, #2c5364);
+    /* Darker elegant gradient */
+
+    --section-bg: #121212;
+    --section-bg-alt: #1a1a1a;
+}
+
+/* Dark mode text overrides */
+[data-theme="dark"] .text-muted {
+    color: #adb5bd !important;
+}
+
+[data-theme="dark"] .lead {
+    color: #ced4da !important;
+}
+
+[data-theme="dark"] h1,
+[data-theme="dark"] h2,
+[data-theme="dark"] h3,
+[data-theme="dark"] h4,
+[data-theme="dark"] h5,
+[data-theme="dark"] h6 {
+    color: #f8f9fa !important;
+}
+
+[data-theme="dark"] p {
+    color: var(--text-color);
+}
+
+[data-theme="dark"] .form-label,
+[data-theme="dark"] label {
+    color: #f8f9fa !important;
+}
+
+/* Fix Placeholder Visibility in Dark Mode */
+[data-theme="dark"] ::placeholder {
+    color: rgba(255, 255, 255, 0.6) !important;
+    opacity: 1;
+    /* Firefox */
+}
+
+[data-theme="dark"] .form-control {
+    background-color: #2c2c2c;
+    border-color: #444;
+    color: #fff;
+}
+
+[data-theme="dark"] .form-control:focus {
+    background-color: #333;
+    border-color: var(--primary-color);
+    color: #fff;
+}
+
+/* Fix Input Group Text in Dark Mode (Icons) */
+[data-theme="dark"] .input-group-text {
+    background-color: #2c2c2c !important;
+    border-color: #444;
+    color: #ccc;
+}
+
+/* Container highlighting in dark mode */
+[data-theme="dark"] .container.py-5,
+[data-theme="dark"] .container.py-4 {
+    background-color: rgba(30, 30, 30, 0.5);
+    border-radius: 15px;
+    padding-left: 2rem !important;
+    padding-right: 2rem !important;
+}
+
+/* Fix List Group in Dark Mode */
+[data-theme="dark"] .list-group-item {
+    background-color: transparent;
+    color: var(--text-color);
+    border-color: rgba(255, 255, 255, 0.1);
+}
+
+body {
+    font-family: 'Outfit', sans-serif;
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    overflow-x: hidden;
+    transition: background-color 0.3s, color 0.3s;
+    padding-top: 80px;
+    /* Prevent Navbar Overlap */
+}
+
+/* Utility classes for theme backgrounds */
+.bg-theme {
+    background-color: var(--section-bg) !important;
+    color: var(--text-color);
+}
+
+.bg-theme-alt {
+    background-color: var(--section-bg-alt) !important;
+    color: var(--text-color);
+}
+
+/* Premium Header Background */
+.bg-header-gradient {
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: #333;
+}
+
+[data-theme="dark"] .bg-header-gradient {
+    /* Dark elegant gradient */
+    background: linear-gradient(135deg, #2c3e50 0%, #000000 100%);
+    color: #f8f9fa;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: 'Montserrat', sans-serif;
+    font-weight: 700;
+}
+
+/* Navbar Premium Styling */
+.navbar {
+    background: var(--navbar-bg);
+    /* Krishna Theme Gradient */
+    backdrop-filter: blur(10px);
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    padding: 1rem 0;
+    transition: background 0.3s;
+}
+
+.navbar-brand {
+    font-size: 1.6rem;
+    color: var(--navbar-text) !important;
+    font-weight: 800;
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.2);
+    display: flex;
+    align-items: center;
+    padding: 0;
+}
+
+.navbar-brand img {
+    height: 50px !important;
+    /* Larger clear logo */
+    width: auto;
+    margin-right: 15px;
+    object-fit: contain;
+    /* Ensure no distortion */
+    /* Removed drop-shadow to avoid boxy look if transparent part is imperfect */
+    filter: none;
+}
+
+.nav-link {
+    font-weight: 600;
+    color: rgba(255, 255, 255, 0.9) !important;
+    margin: 0 10px;
+    position: relative;
+    transition: color 0.3s;
+}
+
+.nav-link:hover,
+.nav-link.active {
+    color: var(--accent-color) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: -5px;
+    left: 0;
+    background-color: var(--accent-color);
+    transition: width 0.3s;
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 100%;
+}
+
+/* Theme Toggle Button */
+.theme-toggle {
+    cursor: pointer;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: white;
+    font-size: 1.2rem;
+    transition: background 0.3s;
+    margin-left: 15px;
+}
+
+.theme-toggle:hover {
+    background: rgba(255, 255, 255, 0.4);
+}
+
+/* Carousel Styling */
+/* Carousel item relative for absolute positioning of overlay */
+.carousel-item {
+    position: relative;
+    height: 85vh;
+    min-height: 500px;
+    overflow: hidden;
+    /* Ensure overlay stays within bounds */
+}
+
+.carousel-item img {
+    object-fit: cover;
+    height: 100%;
+    width: 100%;
+}
+
+/* The Overlay - Hidden by default */
+.carousel-item::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0.5);
+    /* Dark tint */
+    backdrop-filter: blur(8px);
+    /* Blur effect */
+    opacity: 0;
+    transition: opacity 0.4s ease;
+    z-index: 1;
+    pointer-events: none;
+    /* Mouse passes through */
+}
+
+/* Show overlay on hover */
+.carousel-item:hover::after {
+    opacity: 1;
+}
+
+.carousel-caption {
+    background: transparent;
+    padding: 2rem;
+    bottom: 20%;
+    /* Keep original position */
+    z-index: 2;
+    /* Sit on top of overlay */
+
+    left: 0;
+    right: 0;
+    width: 100%;
+    max-width: 100%;
+
+    transition: all 0.4s ease;
+    pointer-events: none;
+}
+
+/* Ensure text is readable without background */
+.carousel-caption h5,
+.carousel-caption p {
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.8) !important;
+}
+
+.carousel-caption h5 {
+    font-size: 3rem;
+    margin-bottom: 1rem;
+    text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.5);
+    color: #fff;
+}
+
+.carousel-caption p {
+    color: #eee;
+}
+
+.btn-primary-custom {
+    background: linear-gradient(45deg, var(--primary-color), var(--secondary-color));
+    border: none;
+    padding: 12px 30px;
+    border-radius: 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    transition: transform 0.3s, box-shadow 0.3s;
+    color: white !important;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.btn-primary-custom:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 20px rgba(37, 117, 252, 0.4);
+    color: white !important;
+}
+
+/* Navbar Book Tickets Button - matches theme */
+.navbar .btn-primary-custom {
+    background: linear-gradient(90deg, #b388ff, #82b1ff);
+    padding: 10px 24px;
+    font-size: 0.95rem;
+}
+
+[data-theme="light"] .navbar .btn-primary-custom {
+    background: linear-gradient(90deg, #6a11cb, #2575fc);
+}
+
+.navbar .btn-primary-custom:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 16px rgba(106, 17, 203, 0.3);
+}
+
+/* Featured Sections */
+.section-title {
+    text-align: center;
+    margin-bottom: 3rem;
+    position: relative;
+    display: inline-block;
+    left: 50%;
+    transform: translateX(-50%);
+}
+
+.section-title::after {
+    content: '';
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: var(--accent-color);
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+.card-custom {
+    background-color: var(--card-bg);
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    transition: transform 0.3s, box-shadow 0.3s, background-color 0.3s;
+    height: 100%;
+    box-shadow: 0 5px 15px var(--card-shadow);
+}
+
+.card-custom:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 30px rgba(0, 0, 0, 0.15);
+}
+
+.card-img-top {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-body {
+    padding: 1.5rem;
+}
+
+.card-title {
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Footer */
+footer {
+    background: #0f2027;
+    /* Dark elegant */
+    color: white;
+    padding-top: 3rem;
+}
+
+.footer-link {
+    color: rgba(255, 255, 255, 0.7);
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.footer-link:hover {
+    color: var(--accent-color);
+}
+
+/* Booking Form */
+.booking-form {
+    background: var(--card-bg);
+    padding: 2rem;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px var(--card-shadow);
+}
+
+.form-control {
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+[data-theme="dark"] .form-control {
+    border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.form-control:focus {
+    box-shadow: 0 0 0 0.25rem rgba(37, 117, 252, 0.25);
+    border-color: var(--secondary-color);
+    background-color: var(--bg-color);
+    color: var(--text-color);
+}
+
+/* Map placeholder */
+.map-container {
+    height: 400px;
+    background: var(--card-bg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 15px;
+    color: var(--text-color);
+    border: 1px solid rgba(0, 0, 0, 0.1);
+}
+
+/* Responsive adjustments */
+@media (max-width: 768px) {
+    .carousel-caption h5 {
+        font-size: 1.8rem;
+    }
+
+    .navbar-brand {
+        font-size: 1.5rem;
+    }
+}

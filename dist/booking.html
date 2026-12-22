@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking - Krishna Theme Park</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.10.0/font/bootstrap-icons.css" rel="stylesheet">
+    <link href="styles.css" rel="stylesheet">
+<script defer src="main.bundle.js"></script><script defer src="booking.bundle.js"></script></head>
+
+<body>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <img src="assets/logo.svg" alt="Krishna Logo">
+                KRISHNA THEME PARK
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+                <ul class="navbar-nav align-items-center">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="rides.html">Rides</a></li>
+                    <li class="nav-item"><a class="nav-link active" href="booking.html">Booking</a></li>
+                    <li class="nav-item"><a class="nav-link" href="about_contact.html">About & Contact</a></li>
+                    <li class="nav-item ms-2 d-flex align-items-center" id="auth-nav-item">
+                        <a class="btn btn-outline-primary me-2" href="login.html">Login</a>
+                        <a class="btn btn-primary-custom" href="signup.html">Sign Up</a>
+                    </li>
+                    <li class="nav-item">
+                        <button id="themeToggle" class="theme-toggle" aria-label="Toggle Dark Mode">
+                            <i class="bi bi-moon-fill" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Header -->
+    <header class="py-5 mt-5 bg-header-gradient text-center">
+        <div class="container py-5">
+            <h1 class="display-4 fw-bold">Book Your Experience</h1>
+            <p class="lead text-muted">Secure your entry tickets and pre-book delicious meals.</p>
+        </div>
+    </header>
+
+    <div class="container py-5">
+        <div class="row g-5">
+            <!-- Ticket Booking Form -->
+            <div class="col-lg-7">
+                <div class="booking-form">
+                    <h3 class="mb-4 text-primary">Ticket Reservation</h3>
+                    <form>
+                        <div class="row g-3">
+                            <div class="col-md-6">
+                                <label class="form-label">Full Name</label>
+                                <input type="text" class="form-control" id="name" placeholder="John Doe">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Email Address</label>
+                                <input type="email" class="form-control" id="email" placeholder="john@example.com">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Date of Visit</label>
+                                <input type="date" class="form-control" id="date">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Phone Number</label>
+                                <input type="tel" class="form-control" id="phone" placeholder="+91 9876543210">
+                            </div>
+
+                            <h5 class="mt-4">Select Tickets</h5>
+                            <div class="col-md-6">
+                                <label class="form-label">Adults (₹800)</label>
+                                <input type="number" class="form-control" id="adults" value="1" min="1">
+                            </div>
+                            <div class="col-md-6">
+                                <label class="form-label">Children (₹500)</label>
+                                <input type="number" class="form-control" id="children" value="0" min="0">
+                            </div>
+
+                            <h5 class="mt-4">Add-ons</h5>
+                            <div class="col-12">
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="expressPass">
+                                    <label class="form-check-label" for="expressPass">
+                                        Express Pass (Skip the lines) - ₹400/person
+                                    </label>
+                                </div>
+                                <div class="form-check">
+                                    <input class="form-check-input" type="checkbox" id="preBookFood">
+                                    <label class="form-check-label" for="preBookFood">
+                                        Pre-book Lunch Combo (Burger/Dosa + Drink) - ₹250/person
+                                    </label>
+                                </div>
+                            </div>
+
+                            <div class="col-12 mt-4">
+                                <button type="submit" class="btn btn-primary-custom w-100 py-2">Proceed to
+                                    Payment</button>
+                            </div>
+                        </div>
+                    </form>
+                </div>
+            </div>
+
+            <!-- Pre-Book Food Visuals -->
+            <div class="col-lg-5">
+                <div class="card card-custom h-100">
+                    <img src="assets/food_court_thumb_1770209451473.png" class="card-img-top" style="height: 300px;"
+                        alt="Food Court">
+                    <div class="card-body">
+                        <h4 class="card-title">Hungry? Book Online!</h4>
+                        <p class="card-text">Save time and money by pre-booking your meals. Enjoy our wide range of
+                            multi-cuisine options at the Food Court.</p>
+                        <ul class="list-group list-group-flush">
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Burger Combo
+                                <span class="badge bg-primary rounded-pill">₹250</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Dosa Platter
+                                <span class="badge bg-primary rounded-pill">₹200</span>
+                            </li>
+                            <li class="list-group-item d-flex justify-content-between align-items-center">
+                                Family Pizza Meal
+                                <span class="badge bg-primary rounded-pill">₹600</span>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="text-center text-lg-start">
+        <div class="container py-4">
+            <div class="text-center">
+                <p>&copy; 2026 Krishna Theme Park. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
